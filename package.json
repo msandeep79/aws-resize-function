@@ -15,6 +15,7 @@
     "cross-env": "^5.2.0",
     "dotenv": "^7.0.0",
     "io-ts": "^1.8.5",
+    "node-fetch": "^3.3.2",
     "ramda": "^0.26.1",
     "sharp": "^0.22.1",
     "source-map-support": "^0.5.12",
@@ -43,7 +44,7 @@
   },
   "scripts": {
     "clean": "shx rm -Rf build node_modules",
-    "build": "tsc -p .",
+    "build": "node init && tsc -p .",
     "format": "prettier \"src/**/*.{js,ts,tsx}\" --write",
     "lint": "ts-node node_modules/.bin/tslint -p . -t verbose",
     "test": "chamber exec ${PROJECT} -- mocha",
